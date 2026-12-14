@@ -11,3 +11,5 @@ E2E-тесты, покрывающие:
 npm install
 npx playwright install chromium
 npm test
+
+![Тесты прошли](./screenshots/test-passed.png)
